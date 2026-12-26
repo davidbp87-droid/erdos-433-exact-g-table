@@ -1,5 +1,8 @@
 Subject: Erdős #433 — exact g(5,n) n<=199, g(6,n) n<=99, g(7,n) n<=71; undetermined residues attain Dixmier lower bound (partial, finite)
 
+> **Correction / citation update (2026-12-26).** Before calling this pattern new, V. F. Lev, 'On the extremal aspect of the Frobenius problem' (1996), must be checked; it may cover part of it (submission lq2up7). Novelty wording below is softened/withdrawn pending that comparison, and Lev (1996) is cited here. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 PARTIAL (computational only): exact finite values for Erdős #433.
 The problem (g(k,n) ~ n^2/(k-1) for fixed k) was proved by Dixmier
 (1990), who determined g(k,n) exactly when n mod (k-1) is in {0,1,2}

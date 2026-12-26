@@ -1,5 +1,8 @@
 # Erdős #433 — exact g(k,n) table for k=5,6,7 (finite partial result)
 
+> **Correction / citation update (2026-12-26).** Before calling this pattern new, V. F. Lev, 'On the extremal aspect of the Frobenius problem' (1996), must be checked; it may cover part of it (submission lq2up7). Novelty wording below is softened/withdrawn pending that comparison, and Lev (1996) is cited here. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Status of the problem.** Erdős Problem #433 asks whether, for fixed k>=2,
 g(k,n) ~ n^2/(k-1), where g(k,n) is the largest Frobenius number G(A) over
 k-element subsets A of {1,...,n} with gcd(A)=1. This was **proved by Dixmier
